@@ -229,7 +229,7 @@ class _OtpCoordinatorState extends State<_OtpCoordinator> {
                                   // decoration: TextDecoration.underline,
                                 ),
                               ),
-                            ),
+                             ),
                           ),
                           TextSpan(
                             text: '.',
